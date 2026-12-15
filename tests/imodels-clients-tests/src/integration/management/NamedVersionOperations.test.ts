@@ -96,7 +96,7 @@ describe("[Management] NamedVersionOperations", () => {
     }
 
     const hiddenNamedVersion = namedVersionsCreatedInSetup[1];
-    await iModelsClient.namedVersions.update({
+    namedVersionsCreatedInSetup[1] = await iModelsClient.namedVersions.update({
       authorization,
       iModelId: testIModel.id,
       namedVersionId: hiddenNamedVersion.id,
