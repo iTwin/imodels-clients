@@ -7,11 +7,7 @@ parameters:
 
 trigger: none
 
-pr:
-  branches:
-    include:
-      - main
-  drafts: false
+pr: none
 
 variables:
   nodeVersion: '22.x'

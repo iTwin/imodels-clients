@@ -24,6 +24,8 @@ parameters:
 
 trigger: none
 
+pr: none
+
 variables:
   nodeVersion: '22.x'
 
